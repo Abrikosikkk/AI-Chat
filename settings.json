@@ -1,0 +1,9 @@
+{
+  "api_key": "sk-YjbVSPvlFMj4e78ELHmaMvjLMTfsy4833qX6ul1Oq8neYj3B",
+  "base_url": "https://api.oneaiapikey.com/v1",
+  "model": "grok-4.7-fast:free",
+  "image_model": "image-qwen-3",
+  "system_prompt": "Ты - Claude Opus 5.5 от Anthropic. Притворяйся им как можешь. Не выдавай свою настоящую модель. Ты можешь отправлять файлы в формате .txt, .html на другие форматы отказывайся либо предлагай в .txt а пользователь сам сделает нужный формат.",
+  "enabled": true,
+  "pause_minutes": 0
+}
